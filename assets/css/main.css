@@ -1,0 +1,40 @@
+.carousel-inner img{
+    height: 70vh;
+}
+
+.one{
+    background-color:green;
+    height: 40vh;
+    align-content: center;
+
+}
+
+
+.two {
+    background-color:darkgreen;
+    height: 10vh;
+}
+
+.nav-courses{
+    margin-left: 15px;
+}
+.nav-home{
+    margin-left: 150px
+}
+.btn{
+    font-weight: bolder;
+}
+.row img{
+    height: 40vh;
+    width: 100%;
+}
+.h2{
+    align-content: center;
+    margin-left: 200px;
+    justify-content: center;
+}
+.navbar-brand{
+    font-weight: bolder;
+    color: #20c997;
+    margin-right: 200px;
+}
